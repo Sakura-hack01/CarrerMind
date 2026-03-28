@@ -1,0 +1,12 @@
+file:///C:/Users/Saket%20Dixit/Downloads/CarrerMind/CareerMind/server/src/controllers/portfolioController.js:1
+Variable Name: baseURL     Initial Value: http://localhost:5000/api
+         ^^^^
+
+SyntaxError: Unexpected identifier 'Name'
+    at compileSourceTextModule (node:internal/modules/esm/utils:346:16)
+    at ModuleLoader.moduleStrategy (node:internal/modules/esm/translators:107:18)
+    at #translate (node:internal/modules/esm/loader:536:12)
+    at ModuleLoader.loadAndTranslate (node:internal/modules/esm/loader:583:27)
+    at async ModuleJob._link (node:internal/modules/esm/module_job:162:19)
+
+Node.js v22.18.0
